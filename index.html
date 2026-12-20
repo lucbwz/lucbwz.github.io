@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>rclone-backup</title>
+  <meta name="description" content="Private Backup-Anwendung für Google Drive">
+  <style>
+    :root { color-scheme: light dark; }
+    body { max-width: 42rem; margin: 3rem auto; padding: 0 1.25rem; font: 1.05rem/1.6 system-ui, sans-serif; }
+    h1 { line-height: 1.2; }
+    h2 { margin-top: 2rem; font-size: 1.25rem; }
+    footer { margin-top: 3rem; padding-top: 1rem; border-top: 1px solid #8886; font-size: .95rem; }
+  </style>
+</head>
+<body>
+<main>
+<h1>rclone-backup</h1>
+<p>rclone-backup ist eine private, nicht kommerzielle Anwendung. Sie sichert Dateien vom Rechner des Betreibers verschlüsselt in dessen eigenes Google Drive.</p>
+
+<h2>Was die Anwendung macht</h2>
+<ul>
+  <li>Das Programm restic verschlüsselt die Dateien auf dem Rechner.</li>
+  <li>Das Programm rclone lädt die verschlüsselten Daten in Google Drive hoch, löscht dort veraltete Sicherungen und lädt Daten für eine Wiederherstellung herunter.</li>
+</ul>
+
+<h2>Zugriff auf Google Drive</h2>
+<p>Die Anwendung nutzt nur die Berechtigung <code>drive.file</code>. Damit sieht und ändert sie ausschließlich Dateien, die sie selbst angelegt hat. Andere Dateien in Google Drive bleiben für sie unsichtbar.</p>
+
+<h2>Wer sie nutzt</h2>
+<p>Nur der Betreiber mit seinem eigenen Google-Konto. Es gibt keine Registrierung und kein Angebot für andere Personen.</p>
+</main>
+<footer><a href="datenschutz.html">Datenschutzerklärung</a></footer>
+</body>
+</html>
